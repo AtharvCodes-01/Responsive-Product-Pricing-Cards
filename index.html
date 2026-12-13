@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Product Pricing Cards</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <section class="pricing-section">
+
+        <!-- Heading -->
+        <div class="heading">
+            <h1>Choose Your Perfect Plan</h1>
+            <p>Simple pricing. Powerful features. No hidden charges.</p>
+        </div>
+
+        <!-- Monthly / Yearly Toggle -->
+        <div class="billing-toggle">
+
+            <button class="billing-btn active" data-cycle="monthly">
+                Monthly
+            </button>
+
+            <button class="billing-btn" data-cycle="yearly">
+                Yearly
+            </button>
+
+            <span class="save-badge">Save 20%</span>
+
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Basic Plan -->
+            <div class="pricing-card">
+
+                <h2>Basic</h2>
+
+                <p class="plan-description">
+                    Perfect for beginners.
+                </p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                    data-monthly="199"
+                    data-yearly="159">199</span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ 5 Projects</li>
+                    <li>✔ Basic Support</li>
+                    <li>✔ 5 GB Storage</li>
+                    <li>✔ Basic Analytics</li>
+                    <li>✖ Priority Support</li>
+                </ul>
+
+                <button class="plan-btn">
+                    Get Started
+                </button>
+
+            </div>
+
+
+            <!-- Standard Plan -->
+            <div class="pricing-card popular">
+
+                <div class="popular-badge">
+                    MOST POPULAR
+                </div>
+
+                <h2>Standard</h2>
+
+                <p class="plan-description">
+                    Best for growing businesses.
+                </p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                    data-monthly="499"
+                    data-yearly="399">499</span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ 20 Projects</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ 50 GB Storage</li>
+                    <li>✔ Advanced Analytics</li>
+                    <li>✔ Team Collaboration</li>
+                </ul>
+
+                <button class="plan-btn">
+                    Choose Plan
+                </button>
+
+            </div>
+
+
+            <!-- Premium Plan -->
+            <div class="pricing-card">
+
+                <div class="best-value">
+                    BEST VALUE
+                </div>
+
+                <h2>Premium</h2>
+
+                <p class="plan-description">
+                    Perfect for professionals.
+                </p>
+
+                <div class="price">
+                    ₹<span class="amount"
+                    data-monthly="999"
+                    data-yearly="799">999</span>
+
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ 200 GB Storage</li>
+                    <li>✔ Premium Analytics</li>
+                    <li>✔ Advanced Security</li>
+                </ul>
+
+                <button class="plan-btn">
+                    Go Premium
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2026 Pricing Cards. All Rights Reserved.</p>
+        </div>
+
+    </section>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>

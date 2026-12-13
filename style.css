@@ -1,0 +1,265 @@
+/* Google Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Main Section */
+.pricing-section {
+    width: 100%;
+    padding: 70px 20px;
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #a7b0c0;
+    font-size: 15px;
+}
+
+/* Billing Toggle */
+.billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 55px;
+}
+
+.billing-btn {
+    padding: 11px 25px;
+    border: 1px solid #334155;
+    background: #111c30;
+    color: #ffffff;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.billing-btn:hover,
+.billing-btn.active {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.save-badge {
+    background: #123d32;
+    color: #4ade80;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Pricing Container */
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* Pricing Card */
+.pricing-card {
+    position: relative;
+    background: #111c30;
+    border: 1px solid #26354d;
+    border-radius: 18px;
+    padding: 40px 30px;
+    width: 33.33%;
+    max-width: 350px;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease,
+                border-color 0.4s ease;
+}
+
+/* Hover Effect */
+.pricing-card:hover {
+    transform: translateY(-12px);
+    border-color: #3b82f6;
+    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.2);
+}
+
+/* Popular Card */
+.pricing-card.popular {
+    border: 2px solid #3b82f6;
+    background: linear-gradient(
+        160deg,
+        #172c4b,
+        #111c30
+    );
+    transform: scale(1.05);
+    box-shadow: 0 10px 35px rgba(37, 99, 235, 0.15);
+}
+
+.pricing-card.popular:hover {
+    transform: scale(1.05) translateY(-12px);
+}
+
+/* Badges */
+.popular-badge,
+.best-value {
+    position: absolute;
+    top: -13px;
+    right: 20px;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.popular-badge {
+    background: #2563eb;
+    color: white;
+}
+
+.best-value {
+    background: #f59e0b;
+    color: #111827;
+}
+
+/* Plan Heading */
+.pricing-card h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.plan-description {
+    color: #9ca3af;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Price */
+.price {
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.amount {
+    font-size: 42px;
+}
+
+.period {
+    font-size: 13px;
+    color: #9ca3af;
+    font-weight: 400;
+}
+
+/* Features */
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.pricing-card ul li {
+    font-size: 13px;
+    color: #d1d5db;
+    padding: 12px 0;
+    border-bottom: 1px solid #26354d;
+}
+
+/* Buttons */
+.plan-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.plan-btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.03);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .pricing-container {
+        flex-wrap: wrap;
+    }
+
+    .pricing-card {
+        width: 45%;
+    }
+
+    .pricing-card.popular {
+        transform: none;
+    }
+
+    .pricing-card.popular:hover {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .pricing-section {
+        padding: 45px 15px;
+    }
+
+    .heading h1 {
+        font-size: 27px;
+    }
+
+    .heading p {
+        font-size: 13px;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .pricing-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .pricing-card.popular {
+        transform: none;
+    }
+
+    .pricing-card.popular:hover {
+        transform: translateY(-10px);
+    }
+}
